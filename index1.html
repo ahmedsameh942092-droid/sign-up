@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Legend Access</title>
+    <link rel="stylesheet" href="sameh.css">
+    <style>
+    /* التصميم هنا بستايل "دوري الأبطال" أزرق وذهبي */
+body {
+    background: radial-gradient(circle, #001f3f 0%, #00050a 100%); /* أزرق ملكي */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    color: white;
+}
+
+.card-container {
+    padding: 3px;
+    border-radius: 15px;
+    background: linear-gradient(45deg, #ffd700, #007bff); /* ذهبي وأزرق */
+}
+
+.form-card {
+    background: #0a0a0a;
+    padding: 40px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+}
+
+h2 { color: #ffd700; text-shadow: 0 0 10px #ffd700; }
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: #1a1a1a;
+    border: 1px solid #ffd700;
+    border-radius: 5px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.glow-btn {
+    width: 100%;
+    padding: 12px;
+    background: #ffd700;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.glow-btn:hover {
+    box-shadow: 0 0 30px #ffd700;
+    transform: scale(1.02);
+}
+
+a { color: #ffd700; }
+    
+    </style>
+    
+</head>
+<body> 
+
+<script src="">
+
+document.getElementById('loginForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    // المسار اللي طلبته يوديك على index.html
+    window.location.href = "index.html"; 
+});
+</script>
+    <div class="card-container">
+        <form id="loginForm" class="form-card">
+            <h2>دخول النجوم ⭐</h2>
+            <div class="input-group">
+                <input type="email" id="loginEmail" required placeholder="البريد الإلكتروني">
+            </div>
+            <div class="input-group">
+                <input type="password" id="loginPass" required placeholder="كلمة المرور">
+            </div>
+            <button type="submit" class="glow-btn">دخول الملعب</button>
+            <p >ليس لديك حساب؟ <a href="index.html">سجل الآن</a></p>
+            
+        </form>
+    </div>
+    <script src="sameh.js"></script>
+</body>
+</html>

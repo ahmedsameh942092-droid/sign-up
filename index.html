@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Champions Arena</title>
+    <link rel="stylesheet" href="Ahmed.css">
+    <style> 
+    body {
+    background: radial-gradient(circle, #0a2e12 0%, #020d04 100%); /* أخضر ملعب غامق */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+.card-container {
+    position: relative;
+    padding: 3px;
+    border-radius: 15px;
+    background: linear-gradient(45deg, #fbff00, #00ff40, #00d4ff); /* ألوان مضيئة */
+}
+
+.form-card {
+    background: #111;
+    padding: 40px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 255, 64, 0.2);
+}
+
+h2 { color: #00ff40; text-shadow: 0 0 10px #00ff40; margin-bottom: 30px; }
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: #222;
+    border: 1px solid #333;
+    border-radius: 5px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #00ff40;
+    box-shadow: 0 0 10px #00ff40;
+}
+
+.glow-btn {
+    width: 100%;
+    padding: 12px;
+    background: #00ff40;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.glow-btn:hover {
+    background: #fff;
+    box-shadow: 0 0 20px #00ff40;
+}
+
+a { color: #00d4ff; text-decoration: none; }
+    </style>
+</head>
+<body>
+<script >
+
+document.getElementById('signupForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('تم تسجيلك كلاعب محترف! جارٍ الانتقال للملعب...');
+    window.location.href = "index1.html"; // بعد التسجيل يروح لصفحة الدخول
+});
+</script>
+    <div class="card-container"> 
+        <div class="stadium-light"></div>
+        <form id="signupForm" class="form-card">
+            <h2>انضم للفريق ⚽</h2>
+            <div class="input-group">
+                <input type="text" id="username" required placeholder="اسم المستخدم">
+            </div>
+            <div class="input-group">
+                <input type="email" id="email" required placeholder="البريد الإلكتروني">
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" required placeholder="كلمة المرور">
+            </div>
+            <button type="submit" class="glow-btn">تسجيل اللاعب</button>
+            <p>لديك حساب بالفعل؟ <a href="index1.html">سجل دخولك</a></p>
+        </form>
+    </div>
+    <script src="Ahmed.js"></script>
+</body>
+</html>
